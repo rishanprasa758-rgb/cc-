@@ -1,18 +1,20 @@
 /**
- * 西电选课抢课脚本 - CourseChooseBoom Console 版
+ * 西电选课抢课脚本 - CourseGrab Console 版
  *
  * 使用方法：
  *   1. 打开 https://xk.xidian.edu.cn/xsxk/elective/grablessons?batchId=你的批次号
  *   2. 登录
  *   3. F12 → Console，粘贴整个脚本，回车
  *
- * 自定义课程：修改下面 COURSES 数组，按 code/teacher 填写即可
+ * 自定义课程：修改下面 COURSES 数组
+ *   { code: '课号', teacher: '教师名' }
+ *
  *   stop()   — 停止
  *   status() — 查看进度
  *   skip()   — 跳过当前卡住的课
  */
 
-// ==================== 改这里！你的目标课程 ====================
+// ==================== 你的目标课程（改成你自己的） ====================
 const COURSES = [
     { code: '24TS2005', teacher: '丰博' },
     { code: '24IC7242', teacher: '张宁' },
